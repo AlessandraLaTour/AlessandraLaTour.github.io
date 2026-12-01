@@ -1,269 +1,440 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alessandra La Tour</title>
-<meta name="description" content="Alessandra La Tour — environmental research and communications professional, MSc Governance of Sustainability, Leiden University.">
-<style>
-  :root {
-    --ink: #1f2a24;
-    --muted: #5c6b63;
-    --accent: #2f6b4f;
-    --line: #e3e8e4;
-    --bg: #fafaf8;
-    --card: #ffffff;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    color: var(--ink);
-    background: var(--bg);
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-  .page {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 64px 24px 80px;
-  }
-
-  /* Header */
-  header { margin-bottom: 48px; }
-  header h1 {
-    font-size: 2.4rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    margin-bottom: 4px;
-  }
-  .subtitle {
-    color: var(--accent);
-    font-size: 1.05rem;
-    font-weight: 600;
-    margin-bottom: 16px;
-  }
-  .tagline {
-    color: var(--muted);
-    max-width: 60ch;
-    margin-bottom: 20px;
-  }
-  .contact {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 20px;
-    font-size: 0.92rem;
-  }
-  .contact a {
-    color: var(--accent);
-    text-decoration: none;
-    border-bottom: 1px solid transparent;
-  }
-  .contact a:hover { border-bottom-color: var(--accent); }
-  .contact span { color: var(--muted); }
-
-  /* Sections */
-  section { margin-bottom: 40px; }
-  h2 {
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: var(--muted);
-    border-bottom: 1px solid var(--line);
-    padding-bottom: 8px;
-    margin-bottom: 20px;
-  }
-
-  /* Entries */
-  .entry {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    padding: 20px 22px;
-    margin-bottom: 14px;
-  }
-  .entry-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 16px;
-    flex-wrap: wrap;
-    margin-bottom: 4px;
-  }
-  .entry-head h3 { font-size: 1.02rem; font-weight: 650; }
-  .entry-head .org { color: var(--muted); font-weight: 500; }
-  .entry-head .date {
-    color: var(--muted);
-    font-size: 0.85rem;
-    white-space: nowrap;
-  }
-  .entry p { color: var(--muted); font-size: 0.95rem; }
-  .entry ul {
-    margin: 10px 0 0 18px;
-    color: var(--muted);
-    font-size: 0.95rem;
-  }
-  .entry li { margin-bottom: 5px; }
-  .entry li strong { color: var(--ink); font-weight: 600; }
-
-  /* Chips */
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-  .chip {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    padding: 4px 14px;
-    font-size: 0.85rem;
-    color: var(--ink);
-  }
-
-  footer {
-    margin-top: 56px;
-    padding-top: 20px;
-    border-top: 1px solid var(--line);
-    color: var(--muted);
-    font-size: 0.82rem;
-  }
-
-  @media (max-width: 560px) {
-    header h1 { font-size: 2rem; }
-    .page { padding: 40px 18px 60px; }
-  }
-</style>
+<title>Alessandra La Tour — Research · Policy · Communications</title>
+<meta name="description" content="Alessandra La Tour — researcher working across environmental science, international policy and communications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="page">
 
-  <header>
-    <h1>Alessandra La Tour</h1>
-    <p class="subtitle">MSc Governance of Sustainability</p>
-    <p class="tagline">
-      Environmental research and communications professional with experience across UK and EU
-      sustainability organisations. Skilled in translating complex climate and policy research into
-      clear, engaging content, managing stakeholder relationships and delivering communications
-      across different audiences. Looking to use my background in environmental science, policy and
-      communications to help drive meaningful environmental change.
-    </p>
-    <div class="contact">
-      <a href="https://linkedin.com/in/alessandra-la-tour" target="_blank" rel="noopener">LinkedIn</a>
-      <span>+44 7572 444060</span>
-      <a href="mailto:dlt.alessandra@gmail.com">dlt.alessandra@gmail.com</a>
+<nav>
+  <div class="wrap">
+    <a class="nav-name" href="#top">Alessandra La Tour</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#top">Home</a>
+      <a href="#work">Projects &amp; Research</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#learning">Learning &amp; Engagement</a>
+      <a href="#beyond">About Me</a>
     </div>
-  </header>
+  </div>
+</nav>
 
-  <section>
-    <h2>Experience</h2>
+<!-- ============ 1. HERO ============ -->
+<header class="hero" id="top">
+  <img class="hero-bg" src="images/hero.jpg" alt="A Norwegian fjord landscape — steep mountains meeting cold water">
+  <div class="hero-overlay"></div>
+  <div class="wrap hero-inner">
+    <p class="hero-name">Alessandra La Tour</p>
+    <p class="eyebrow">Research · Policy · Communications</p>
+    <h1>Exploring the relationship between people, policy and the natural world.</h1>
+    <p class="lede">Researcher working across environmental science, international policy and communications.</p>
+    <a class="text-link" href="#work">Explore my work ↓</a>
+  </div>
+</header>
 
-    <div class="entry">
-      <div class="entry-head">
-        <h3>Research Analyst &mdash; <span class="org">Miller Research</span></h3>
-        <span class="date">November 2025 &ndash; Present</span>
+<!-- ============ 2. SELECTED WORK ============ -->
+<section id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Research · Writing · Projects</p>
+      <h2>Projects &amp; ongoing research</h2>
+      <p>A collection of my research, writing and published work, spanning environmental science, international policy, social research and strategic communications.</p>
+    </div>
+
+    <article class="project feature-project">
+      <div class="ph ar-16x9">
+        <img class="photo" src="images/fjords.jpg" alt="A Norwegian fjord with the Norwegian flag — cold, deep water between steep forested mountains" style="object-position: 50% 80%;">
+        <div class="ph-title">
+          <span class="pt-meta">Independent research &amp; writing · Work in progress</span>
+          <h3>Balancing nature and livelihoods: the future of Norway&rsquo;s fjords</h3>
+        </div>
       </div>
-      <ul>
-        <li>Translate complex environmental and social research into clear reports, presentations and recommendations for clients and policymakers, covering climate change, food security, environmental policy and social inclusion.</li>
-        <li>Coordinate stakeholder engagement, interviews and workshops, including facilitating discussions on climate risks with Welsh policymakers and communicating findings to diverse audiences.</li>
-        <li>Deputy Project Manager on a UK antimicrobial resistance project, managing client communications, stakeholder recruitment, research delivery and competing deadlines.</li>
-        <li>Draft and secure competitive tender applications for research and consultancy projects, valued at up to &pound;150,000.</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-head">
-        <h3>Project &amp; Policy Intern &mdash; <span class="org">European Environment and Sustainable Development Advisory Councils (EEAC) Network</span></h3>
-        <span class="date">February &ndash; June 2025</span>
+      <div class="feature-body">
+        <p>An independent research project and article exploring the discovery of cold-water corals in Norway&rsquo;s fjords and proposals for aquaculture development. The research examines competing environmental, economic and community interests, asking how rural communities can protect the natural environments on which they depend while securing their long-term economic future.</p>
+        <div class="link-row">
+          <a class="soon" href="norway.html#stories">Find out what I got up to in Norway →</a>
+        </div>
       </div>
-      <ul>
-        <li>Supported European environmental advisory councils on climate, biodiversity and sustainability research and policy briefs.</li>
-        <li>Led the Network&rsquo;s enlargement strategy, researching prospective members and developing outreach materials and a new member guide.</li>
-        <li>Coordinated webinars, conferences and member engagement across the EU, alongside communications and newsletters.</li>
-      </ul>
+    </article>
+
+    <div class="work-grid">
+      <article class="card">
+        <div class="ph ar-4x3">
+          <img class="photo" src="images/mSc-thesis.jpg" alt="Cover of the MSc thesis on just transition framing in EU climate policy">
+        </div>
+        <p class="cat">EU policy &amp; research · MSc thesis</p>
+        <h3>A just transition for Europe? From the Green Deal to the Clean Industrial Deal</h3>
+        <p>A comparative analysis of how just-transition framing shifted between two landmark EU policy frameworks: The European Green Deal &amp; The Clean Industrial Deal.</p>
+        <p class="links"><a href="pdfs/mSc-thesis.pdf" target="_blank" rel="noopener">Read the thesis (PDF)</a></p>
+      </article>
+
+      <article class="card">
+        <div class="ph ar-4x3">
+          <img class="photo" src="images/women-norway.jpg" alt="Women of Geiranger, Norway">
+        </div>
+        <p class="cat">Writing &amp; communications</p>
+        <h3>The women shaping rural Norway</h3>
+        <p>A blog post celebrating International Women&rsquo;s Day through the stories of the women shaping Geiranger&rsquo;s community, local economy and cultural identity.</p>
+        <p class="links"><a href="https://www.miller-research.co.uk/celebrating-international-womens-day-the-women-of-geiranger/" target="_blank" rel="noopener">Read the article</a></p>
+      </article>
+
+      <article class="card">
+        <div class="ph ar-4x3">
+          <img class="photo" src="images/food-resilience.jpg" alt="Urban food growing and resilient food systems">
+        </div>
+        <p class="cat">Comparative policy research · Miller Research</p>
+        <h3>Building food resilience: lessons from Scotland and Catalonia</h3>
+        <p>Conducted a comparative desk-based review with my colleague Merryn Tully, examining food policy, governance and monitoring frameworks in Scotland and Catalonia to identify lessons and strategic priorities for a National Food Resilience Plan for Wales.</p>
+        <p class="links"><a href="https://www.miller-research.co.uk/building-food-resilience-what-wales-can-learn-from-scotland-and-catalonia/" target="_blank" rel="noopener">Read the article</a></p>
+      </article>
+
+      <article class="card">
+        <div class="ph ar-4x3">
+          <img class="photo" src="images/climate-risk-wales.jpg" alt="A Welsh landscape representing climate risk and resilience">
+        </div>
+        <p class="cat">Climate policy &amp; adaptation · Miller Research</p>
+        <h3>Climate risk and adaptation in West Wales</h3>
+        <p>Contributed to the joint Climate Change Risk Assessment for Carmarthenshire and Ceredigion Public Services Boards, combining evidence reviews, stakeholder engagement and climate risk analysis to identify adaptation priorities and inform local policy and decision-making.</p>
+        <p class="links"><a href="https://www.ceredigion.gov.uk/media/2uzhfe3v/19-carmarthenshire-and-ceredigion-climate-change-risk-assessment-080926.pdf" target="_blank" rel="noopener">Read the assessment (PDF)</a></p>
+      </article>
+
+      <article class="card">
+        <div class="ph ar-4x3">
+          <img class="photo" src="images/legal-needs-wales.jpg" alt="Legal documents and research materials">
+        </div>
+        <p class="cat">Quantitative research · Miller Research</p>
+        <h3>Understanding legal needs in Wales</h3>
+        <p>Contributed to research examining legal needs across Wales through quantitative research, statistical analysis, interpretation of findings and report writing.</p>
+        <p class="links"><a href="pdfs/legal-needs-in-wales.pdf" target="_blank" rel="noopener">Read the report (PDF)</a></p>
+      </article>
+
+      <article class="card">
+        <div class="ph ar-4x3">
+          <img class="photo" src="images/carbon-budget-3.jpg" alt="Wind turbines on a Welsh hillside">
+        </div>
+        <p class="cat">Climate policy &amp; stakeholder insights · Miller Research</p>
+        <h3>Shaping Wales&rsquo; net zero transition: Carbon Budget 3</h3>
+        <p>Conducted qualitative analysis of evidence from public and stakeholder engagement to inform the Welsh Government&rsquo;s Carbon Budget 3 Plan (2026&ndash;2030), identifying barriers to climate action, opportunities for behaviour change and priorities for a just transition.</p>
+        <p class="links"><a href="https://www.gov.wales/sites/default/files/publications/2026-11/shaping-wales-next-climate-plan-public-and-stakeholder-views.pdf" target="_blank" rel="noopener">Read the report (PDF)</a></p>
+      </article>
+
+      <article class="card">
+        <div class="ph ar-4x3">
+          <img class="photo" src="images/podcast.jpg" alt="Conversations on sustainability podcast cover art" style="object-position: 50% 75%;">
+        </div>
+        <p class="cat">Independent communications</p>
+        <h3>Conversations on sustainability</h3>
+        <p>An independent podcast I founded during my master&rsquo;s degree to explore environmental challenges and communicate sustainability research beyond the classroom.</p>
+        <p class="links"><a href="https://open.spotify.com/show/5TIhjgZkaKg0mbyBlCghI8" target="_blank" rel="noopener">Listen on Spotify</a></p>
+      </article>
+
+      <article class="card">
+        <div class="ph ar-4x3">
+          <img class="photo" src="images/eeac-newsletter.jpg" alt="Cover of the EEAC Network Spring 2025 newsletter">
+        </div>
+        <p class="cat">Strategic communications · EEAC Network</p>
+        <h3>Relaunching the EEAC Network newsletter</h3>
+        <p>Relaunched the EEAC Network&rsquo;s newsletter, developing a new editorial structure and reusable template to re-establish regular communications with its European network. Researched and communicated relevant policy developments, publications and network activities for an international audience.</p>
+        <p class="links"><a href="pdfs/eeac-spring-newsletter-2025.pdf" target="_blank" rel="noopener">Read the newsletter</a></p>
+      </article>
+
+      <article class="card">
+        <div class="ph ar-4x3">
+          <img class="photo" src="images/lithium-mining.jpg" alt="An open-cast mine representing lithium extraction">
+        </div>
+        <p class="cat">International political economy · BA thesis</p>
+        <h3>The hidden costs of the green transition: lithium mining in Chile and Australia</h3>
+        <p>A comparative study of the social, economic and environmental impacts of lithium extraction in two of the world&rsquo;s major producing countries.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. EDUCATION ============ -->
+<section id="education">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Education</p>
+      <h2>Studying in the city of peace &amp; justice</h2>
     </div>
 
-    <div class="entry">
-      <div class="entry-head">
-        <h3>Consulting Intern &mdash; <span class="org">DDA International</span></h3>
-        <span class="date">August 2024</span>
+    <div class="edu-feature">
+      <div class="edu-left">
+        <div class="ph" style="aspect-ratio: 3 / 3.4;">
+          <img class="photo" src="images/the-hague.jpg" alt="The Hague, Netherlands">
+        </div>
+        <div class="edu-ba">
+          <h3>BA International Studies</h3>
+          <p class="uni">Leiden University, The Hague</p>
+          <p class="years">2020 &ndash; 2023</p>
+          <p class="edu-desc">An interdisciplinary degree in international politics, economics, history and culture, specialising in Latin America with Spanish and developing an understanding of international affairs and political economy.</p>
+        </div>
       </div>
-      <ul>
-        <li>Conducted research on stakeholder engagement approaches for a coral reef restoration project.</li>
-        <li>Researched Indigenous peoples&rsquo; policy and environmental governance to inform international development work.</li>
-        <li>Supported bids for projects involving development banks, governments and international organisations.</li>
-      </ul>
-    </div>
+      <div class="edu-main">
+        <h3>MSc Governance of Sustainability</h3>
+        <p class="uni">Leiden University, The Hague</p>
+        <p class="years">September 2023 &ndash; July 2025</p>
+        <p class="edu-desc">An interdisciplinary master&rsquo;s combining environmental science and political science in equal measure, exploring both the scientific foundations of environmental challenges and the political, economic and societal conditions that shape our responses to them.</p>
 
-    <div class="entry">
-      <div class="entry-head">
-        <h3>Research &amp; Communications Intern &mdash; <span class="org">Common Vision UK</span></h3>
-        <span class="date">September &ndash; December 2022</span>
-      </div>
-      <ul>
-        <li>Researched community resilience and social impact initiatives, contributing evidence to environmental and food projects, and helped lead citizen science training sessions.</li>
-      </ul>
-    </div>
-  </section>
+        <div class="edu-block">
+          <p class="edu-label">Core areas of study</p>
+          <div class="edu-chips">
+            <span class="edu-chip">Biodiversity and Ecosystems</span>
+            <span class="edu-chip">Materials and Circular Economy</span>
+            <span class="edu-chip">Climate Change and Energy Transitions</span>
+            <span class="edu-chip">Water and Toxicity</span>
+          </div>
+        </div>
 
-  <section>
-    <h2>Education</h2>
+        <div class="edu-block">
+          <p class="edu-label">Research methods &amp; tools</p>
+          <div class="edu-chips">
+            <span class="edu-chip">Qualitative research</span>
+            <span class="edu-chip">Quantitative research</span>
+            <span class="edu-chip">Statistical analysis</span>
+            <span class="edu-chip">ArcGIS</span>
+            <span class="edu-chip">Python</span>
+            <span class="edu-chip">R Markdown</span>
+            <span class="edu-chip">Excel</span>
+          </div>
+        </div>
 
-    <div class="entry">
-      <div class="entry-head">
-        <h3>MSc Governance of Sustainability <span class="org">&mdash; GPA 7.6/10</span></h3>
-        <span class="date">September 2023 &ndash; July 2025</span>
-      </div>
-      <p>Leiden University, The Hague</p>
-      <p>Interdisciplinary degree combining environmental science and political science. Coursework included Climate Change and Energy Transitions, Biodiversity and Ecosystems, Water and Toxicity, and Materials and the Circular Economy. Skills: ArcGIS, Python, RMarkdown, statistics and Excel.</p>
-      <p><strong>Thesis:</strong> Analysis of just-transition framing under the EU Clean Industrial Deal compared with the European Green Deal.</p>
-    </div>
+        <div class="edu-block">
+          <p class="edu-label">Applied consultancy project</p>
+          <div class="consult-grid">
+            <div class="consult">
+              <h4>Fungi Farmers <span class="consult-sub">Scaling circular food production</span></h4>
+              <p>Worked with a Dutch circular agriculture start-up to explore how mushroom production could be scaled whilst maintaining circularity and sustainability standards. Conducted stakeholder interviews and site visits to identify shared challenges and opportunities for collaboration. Our recommendations were subsequently shared with 13 other circular mushroom growers across the Netherlands. <a href="https://www.leiden-delft-erasmus.nl/en/news/mushrooms-heritage-and-banks-students-seek-sustainable-solutions-for-complex-challenges" target="_blank" rel="noopener">Read more about the project</a></p>
+            </div>
+          </div>
+        </div>
 
-    <div class="entry">
-      <div class="entry-head">
-        <h3>BA International Studies <span class="org">&mdash; GPA 7.8/10</span></h3>
-        <span class="date">September 2020 &ndash; July 2023</span>
-      </div>
-      <p>Leiden University, The Hague &mdash; Specialisation in Latin America with Spanish.</p>
-      <p><strong>Thesis:</strong> Comparative analysis of the social, economic and environmental impacts of lithium mining in Chile and Australia.</p>
-    </div>
-  </section>
-
-  <section>
-    <h2>Other</h2>
-
-    <div class="entry">
-      <div class="entry-head">
-        <h3>Member of Common Future Conversations &mdash; <span class="org">Chatham House</span></h3>
-        <span class="date">February 2023 &ndash; Present</span>
-      </div>
-      <p>Participate in policy discussions and workshops exploring ideas to influence decision-makers on global challenges. Engage with Chatham House events and the Queen Elizabeth II Academy for Leadership.</p>
-    </div>
-
-    <div class="entry">
-      <h3 style="font-size:1.02rem; font-weight:650; margin-bottom:10px;">Languages</h3>
-      <div class="chips">
-        <span class="chip">English</span>
-        <span class="chip">Italian</span>
-        <span class="chip">Spanish</span>
+        <div class="edu-block">
+          <p class="edu-label">Beyond the classroom</p>
+          <p class="edu-subtle">Social Committee Chair, Student Mentor and founder of a student sustainability podcast. <a href="pdfs/mSc-thesis.pdf" target="_blank" rel="noopener">MSc thesis (PDF)</a></p>
+        </div>
       </div>
     </div>
+  </div>
+</section>
 
-    <div class="entry">
-      <h3 style="font-size:1.02rem; font-weight:650; margin-bottom:10px;">Skills</h3>
-      <div class="chips">
-        <span class="chip">QGIS</span>
-        <span class="chip">Excel</span>
-        <span class="chip">Statistical Analysis</span>
-        <span class="chip">Qualitative Research</span>
-        <span class="chip">Evidence Synthesis</span>
-        <span class="chip">Project Management</span>
-        <span class="chip">Stakeholder Engagement</span>
-        <span class="chip">Environmental Policy</span>
+<!-- ============ 5. EXPERIENCE ============ -->
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Career</p>
+      <h2>Where I&rsquo;ve worked</h2>
+      <p>Professional experience to date. Selected projects above show this work in more detail.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="date">November 2025 – Present</div>
+        <div>
+          <div class="role-org">
+            <h3>Miller Research</h3>
+            <p class="org">Research Analyst</p>
+            <p class="role">Environmental research and stakeholder engagement</p>
+          </div>
+          <p class="desc">Environmental research and communications across climate change, food security, environmental policy and social inclusion.</p>
+          <p class="links"><a href="https://www.miller-research.co.uk" target="_blank" rel="noopener">miller-research.co.uk</a></p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="date">February – June 2025</div>
+        <div>
+          <div class="role-org">
+            <h3>European Environment and Sustainable Development Advisory Councils (EEAC) Network</h3>
+            <p class="org">Project &amp; Policy Intern</p>
+            <p class="role">EU environmental policy and communications</p>
+          </div>
+          <p class="desc">Research, policy briefs and member engagement for European environmental advisory councils.</p>
+          <p class="links"><a href="https://eeac.eu" target="_blank" rel="noopener">eeac.eu</a></p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="date">August 2024</div>
+        <div>
+          <div class="role-org">
+            <h3>DDA International</h3>
+            <p class="org">Consulting Intern</p>
+            <p class="role">International development consulting</p>
+          </div>
+          <p class="desc">Stakeholder engagement research and bid support for international development projects.</p>
+          <p class="links"><a href="https://www.ddaconsulting.org" target="_blank" rel="noopener">ddaconsulting.org</a></p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="date">September – December 2022</div>
+        <div>
+          <div class="role-org">
+            <h3>Common Vision UK</h3>
+            <p class="org">Research &amp; Communications Intern</p>
+            <p class="role">Community resilience and social impact</p>
+          </div>
+          <p class="desc">Research on community resilience and citizen science training for environmental and food projects.</p>
+          <p class="links"><a href="https://commonvision.uk" target="_blank" rel="noopener">commonvision.uk</a></p>
+        </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <footer>
-    &copy; 2026 Alessandra La Tour
-  </footer>
+<!-- ============ 6. LEARNING & ENGAGEMENT ============ -->
+<section id="learning">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Beyond the classroom</p>
+      <h2>Learning &amp; engagement</h2>
+      <p>Wider intellectual interests, ongoing professional development and engagement with international policy discussions.</p>
+    </div>
 
-</div>
+    <div class="learn-grid">
+      <div class="learn-item">
+        <p class="cat">Membership</p>
+        <h3>Chatham House — Common Future Conversations</h3>
+        <p class="meta">Member since February 2023</p>
+        <p>An international community of young people engaging in discussions on global political, environmental and social challenges. Through policy discussions and workshops, I explore how young people can contribute to international affairs and influence decision-making.</p>
+        <p class="links"><span class="tba">Common Future Conversations — link to be added</span></p>
+      </div>
+
+      <div class="learn-item">
+        <p class="cat">Professional development</p>
+        <h3>Behavioural Science &amp; Behaviour Change</h3>
+        <p class="meta">Course details — to be added</p>
+        <p>Professional development exploring the principles of human behaviour, behavioural research and the application of behavioural insights to policy and practice.</p>
+        <p class="links">
+          <span class="tba">Course title — to be added</span>
+          <span class="tba">Provider — to be added</span>
+          <span class="tba">Completed — to be added</span>
+          <span class="tba">Certificate — to be added</span>
+        </p>
+      </div>
+
+      <div class="learn-item">
+        <p class="cat">Conference · Workshop</p>
+        <h3>British Ecological Society Annual Meeting 2026</h3>
+        <p class="meta">Birmingham, UK · December 2026</p>
+        <p>Workshop: Embedding ecological thinking in public decision-making — co-organiser and facilitator, together with a colleague at Miller Research. The workshop explores how ecological thinking and scientific evidence can be better embedded in public decision-making, bringing together perspectives from environmental research, policy and governance.</p>
+        <p class="links"><span class="tba">Conference programme — link to be added</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. BEYOND THE RESEARCH ============ -->
+<section class="beyond" id="beyond">
+  <div class="wrap beyond-grid">
+    <div>
+      <div class="ph ar-3x4">
+        <span class="ph-label"><b>Photograph</b> — theatre or Norway · your photo here</span>
+      </div>
+      <div class="ph ar-4x3">
+        <span class="ph-label"><b>Photograph</b> — everyday life · your photo here</span>
+      </div>
+    </div>
+    <div class="beyond-text">
+      <p class="eyebrow">Off duty</p>
+      <h2 style="font-size: clamp(1.9rem, 3.6vw, 2.7rem); line-height: 1.15; margin-bottom: 24px;">Beyond the research</h2>
+      <p><em>Personal reflections to be written — a space for theatre, time in Norway, writing and the experiences that shaped my curiosity about the world.</em></p>
+      <p class="placeholder-note">This section is a placeholder. I&rsquo;ll write this myself — feel free to leave it as is until then.</p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <a class="norway-feature" href="norway.html">
+      <div class="norway-feature-grid">
+        <div>
+          <p class="eyebrow">Field notes</p>
+          <h3>A little chapter in Norway</h3>
+          <p>Three months in a small Norwegian fjord community, exploring the relationship between nature, livelihoods and life in remote places.</p>
+          <span class="cta">Explore my time in Norway →</span>
+        </div>
+        <div class="ph ar-4x3">
+          <span class="ph-label"><b>Photograph</b> — Geiranger, Norway · your photo here</span>
+        </div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ============ 8. FOOTER ============ -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>Get in touch</h2>
+        <p class="tag">For research collaborations, speaking invitations, journalism or just to say hello.</p>
+        <div class="footer-links">
+          <a href="https://linkedin.com/in/alessandra-la-tour" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:dlt.alessandra@gmail.com">dlt.alessandra@gmail.com</a>
+          <span class="tba">CV (PDF) — to be added</span>
+        </div>
+      </div>
+      <div class="footer-links" style="align-items:flex-end; text-align:right;">
+        <span class="nav-name" style="font-size:1.4rem;">Alessandra La Tour</span>
+        <span style="color:var(--muted); font-size:0.85rem;">Research · Policy · Communications</span>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>&copy; 2026 Alessandra La Tour</span>
+      <span>Set in Fraunces &amp; Inter</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Mobile menu toggle
+  var toggle = document.querySelector('.nav-toggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function () {
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  links.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Scrollspy
+  var navAnchors = links.querySelectorAll('a');
+  var targets = Array.prototype.slice.call(
+    document.querySelectorAll('header[id], section[id]')
+  );
+  var navName = document.querySelector('nav .nav-name');
+  var hero = document.querySelector('.hero');
+  function onScroll() {
+    var current = '';
+    targets.forEach(function (el) {
+      if (window.scrollY >= el.offsetTop - 100) current = el.id;
+    });
+    navAnchors.forEach(function (a) {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+    if (navName && hero) {
+      navName.classList.toggle('show', window.scrollY > hero.offsetHeight - 80);
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+</script>
+
 </body>
 </html>
