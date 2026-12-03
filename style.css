@@ -215,6 +215,7 @@
   section { padding: 88px 0; }
   section + section { border-top: 1px solid var(--line); }
   .section-head { max-width: 640px; margin-bottom: 48px; }
+  .section-head.wide { max-width: none; }
   .section-head h2 {
     font-size: clamp(1.9rem, 3.6vw, 2.7rem);
     line-height: 1.15;
@@ -348,6 +349,7 @@
     border-bottom: 1px solid var(--line);
   }
   @media (max-width: 640px) { .tl-item { grid-template-columns: 1fr; gap: 6px; } }
+  .tl-item:last-child { border-bottom: none; }
   .tl-item .role-org h3 { font-size: 1.2rem; margin-bottom: 2px; }
   .tl-item .role-org .org { color: var(--green); font-weight: 600; font-size: 0.92rem; }
   .tl-item .role-org .role { color: var(--muted); font-size: 0.88rem; }
@@ -832,6 +834,8 @@ nav .wrap { justify-content: center; }
   max-width: 18ch;
   margin-bottom: 22px;
 }
+.hero-wide h1 { max-width: 30ch; }
+.hero-wide .lede { max-width: 44rem; }
 
 /* ---------- Nav name reveal ---------- */
 nav .nav-name {
